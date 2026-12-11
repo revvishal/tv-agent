@@ -225,7 +225,7 @@ companies:
   - ticker: TMCV
     tv_symbol: NSE-TMCV
     company: Tata Motors Commercial Vehicles Ltd
-    
+
   - ticker: SIGMAADV
     tv_symbol: NSE-SIGMAADV-BE
     company: Sigma Advanced Systems Ltd
